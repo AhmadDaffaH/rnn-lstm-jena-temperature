@@ -1,9 +1,7 @@
 Prediksi Suhu Udara dengan RNN dan LSTM
 
 GSLC Deep Learning: membandingkan SimpleRNN dan LSTM untuk memprediksi suhu 1 jam ke depan.
-Notebook: [Google Colab](https://colab.research.google.com/drive/1NPVK040JRHeN-VMF_bYMfAKyx-m47iIb?usp=sharing)
-
----
+Notebook: Google Colab
 
 1. Introduction
 
@@ -42,9 +40,6 @@ def build(layer_cls, name):
     ], name=name)
     m.compile(loss="mse", optimizer=tf.keras.optimizers.Adam(1e-3), metrics=["mae"])
     return m
-
 Referensi
-
-- TensorFlow, [Time series forecasting](https://www.tensorflow.org/tutorials/structured_data/time_series)
-- Olah, C. (2015), [Understanding LSTM Networks](https://colah.github.io/posts/2015-08-Understanding-LSTMs/)
-- Goodfellow, Bengio, Courville, [Deep Learning, Bab 10](https://www.deeplearningbook.org/contents/rnn.html)
+TensorFlow: Time series forecasting
+Olah: Understanding LSTM Networks
