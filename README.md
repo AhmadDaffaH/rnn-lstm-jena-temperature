@@ -2,7 +2,6 @@
 
 Proyek GSLC Deep Learning: membandingkan SimpleRNN dan LSTM untuk memprediksi suhu udara 1 jam ke depan dari data cuaca 24 jam terakhir.
 
-Penulis: ______________________
 Notebook: [Google Colab](https://colab.research.google.com/drive/1NPVK040JRHeN-VMF_bYMfAKyx-m47iIb?usp=sharing)
 
 ---
